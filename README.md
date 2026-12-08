@@ -28,10 +28,10 @@ Personal portfolio website of **Arvind Kumar**, a third-year B.Tech IT student a
 
 ## Features
 
-- Single static page, no build step and no dependencies
+- Single static page, no build step and no dependencies. 
 - Light and dark theme that follows the system, with a manual toggle
 - Responsive layout that works from phone to desktop
-- Sticky navigation that highlights the current section
+- Sticky navigation that highlights the current section. 
 - Project filters (All, Web apps, AI and ML, Python)
 - Respects the reduced-motion setting
 
