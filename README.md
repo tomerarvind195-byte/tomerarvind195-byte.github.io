@@ -60,8 +60,8 @@ python -m http.server 8000
 
 ## Contact
 
-- Email: tomerarvind195@gmail.com
+- Email: tomerarvind195@gmail.com.
 - LinkedIn: https://www.linkedin.com/in/arvind-kumar-399a60338
 - GitHub: https://github.com/tomerarvind195-byte
 
-Open to internships and entry-level roles.
+Open to internships and entry-level roles.. 
